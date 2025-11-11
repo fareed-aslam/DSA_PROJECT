@@ -1,0 +1,2 @@
+25824,fareed mughal,33,4540405250501,03483270012,AC Lower [Berth Included],fareed express,2632,karachi,nawabshah,12/3/2025,02:34,4:33,A05,3500
+29460,bakhtiar ahmed,13,1234567890123,03332287795,Economy [No Berth],Shalimar Express,SHE753,Karachi,Lahore,24-Dec-2020,16:40 (4:40 PM),20:00 (8:00 PM),B17,2500
